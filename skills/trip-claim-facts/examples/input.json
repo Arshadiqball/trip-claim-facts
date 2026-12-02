@@ -1,0 +1,6 @@
+{
+  "records": "Trip claim. Train fare 126. Departure 2026-05-02.",
+  "anchor": "trip claim",
+  "fact": "train fare",
+  "draft": "This trip claim is for a train fare of 126 on 2026-05-02."
+}
